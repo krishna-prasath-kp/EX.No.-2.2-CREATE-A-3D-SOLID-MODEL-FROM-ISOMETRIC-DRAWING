@@ -22,6 +22,10 @@ To create a 3D model from given orthographic projection.
 2. Draw a horizontal reference line from the sketch centre and mark two points 56 mm apart. These points will locate the centres of the circular features at the ends of the base plate.
 3. At each point, draw a Ø36 mm circle. Add a concentric Ø16 mm circle inside each one, then apply the required dimensions using **Sketch Dimension**.
 4. Use the Line tool to connect the two Ø36 mm circles along their top and bottom edges. Apply Tangent constraints so the lines meet the circles smoothly.
+
+<img width="742" height="591" alt="image" src="https://github.com/user-attachments/assets/6818ffe0-e020-4030-ae7f-1a56da87908d" />
+
+
 5. Trim the unwanted circle and line segments inside the profile, leaving a closed, slot-shaped base outline with two Ø16 mm holes. Click **Finish Sketch**.
 
 <img width="741" height="437" alt="image" src="https://github.com/user-attachments/assets/d1abde07-fa4b-46f2-8d1a-2886d4b968fd" />
